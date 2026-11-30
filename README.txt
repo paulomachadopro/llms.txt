@@ -60,10 +60,10 @@ ESTRUTURA DO ARQUIVO E EXPLICAÇÃO DE CADA BLOCO
 Como numa redação com técnicas de SEO aplicada, o arquivo possui seus markdowns para indicar heading tags, como nos exemplos abaixo:
 
 # Título (h1)
-## Título (h2)
-### Título (h3)
-#### Título (h4)
-##### Título (h5)
+## Subtítulo (h2)
+### Subtítulo (h3)
+#### Subtítulo (h4)
+##### Subtítulo (h5)
 
 Perceba a estrutura:
 
@@ -186,9 +186,10 @@ Quando implementei meu primeiro llms.txt, reparei que o arquivo, depois de consu
 
 No final do arquivo, depois de #END WORDPRESS...
 
-`<Files "llms.txt">
+```<Files "llms.txt">
     Header set Content-Type "text/plain; charset=UTF-8"
-</Files>`
+</Files>
+```
 
 Essa informação dizia que o arquivo era texto puro, mas não especificava a codificação dos caracteres.
 
