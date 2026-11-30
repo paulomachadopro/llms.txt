@@ -186,9 +186,9 @@ Quando implementei meu primeiro llms.txt, reparei que o arquivo, depois de consu
 
 No final do arquivo, depois de #END WORDPRESS...
 
-<Files "llms.txt">
+`<Files "llms.txt">
     Header set Content-Type "text/plain; charset=UTF-8"
-</Files>
+</Files>`
 
 Essa informação dizia que o arquivo era texto puro, mas não especificava a codificação dos caracteres.
 
